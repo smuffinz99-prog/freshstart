@@ -26,7 +26,7 @@
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=14">
+<link rel="stylesheet" href="assets/css/styles.css?v=15">
 <link rel="preload" as="image" href="assets/img/photos/hero-before-mobile.webp?v=13" media="(max-aspect-ratio: 4/5)" fetchpriority="high">
 <link rel="preload" as="image" href="assets/img/photos/hero-after-mobile.webp?v=13" media="(max-aspect-ratio: 4/5)">
 <link rel="preload" as="image" href="assets/img/photos/hero-before-desktop.webp?v=13" media="(min-aspect-ratio: 4/5)" fetchpriority="high">
@@ -40,7 +40,7 @@
       var c = d.createElement('canvas'), g = c.getContext('webgl') || c.getContext('experimental-webgl');
       if (g) {
         h.classList.add('gl');
-        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('scrolly');
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !matchMedia('(pointer: coarse), (max-width: 760px)').matches) h.classList.add('scrolly');
         var x = g.getExtension('WEBGL_lose_context'); if (x) x.loseContext();
       }
     } catch (e) {}
@@ -61,8 +61,9 @@
   "description": "Pressure washing and soft washing for driveways, paths, patios, pavers, decks and house exteriors. Affordable prices, high-quality results and free fixed quotes.",
   "url": "https://freshstart-washing.web.app/",
   "email": "freshstartpressurewashing11@gmail.com",
+  "telephone": "+61 428 220 239",
   "hasMap": "https://maps.google.com/?cid=8337086827298648379",
-  "sameAs": ["https://maps.google.com/?cid=8337086827298648379", "https://www.localsearch.com.au/profile/freshstart-pressure-washing/cmp3cp6d800wn02l803yxh1pb"],
+  "sameAs": ["https://maps.google.com/?cid=8337086827298648379", "https://www.facebook.com/profile.php?id=61597073314914", "https://www.localsearch.com.au/profile/freshstart-pressure-washing/cmp3cp6d800wn02l803yxh1pb"],
   "knowsAbout": ["Driveway cleaning", "Pressure washing", "Concrete cleaning", "Paver cleaning", "House washing", "Soft washing", "Oil stain removal"],
   "image": "https://freshstart-washing.web.app/assets/img/og-image.jpg",
   "logo": "https://freshstart-washing.web.app/assets/img/logo-mark-512.png",
@@ -102,7 +103,7 @@
    "name": "Are you the same business as Fresh Start Pressure Washing in Adelaide?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. FreshStart Pressure Washing is a Brisbane business based in Boondall, QLD. We are not connected to Fresh Start Pressure Washing in Adelaide, SA (freshstartpressurewashing.com.au), and the phone number 0438 330 316 is not ours. Our only website is freshstart-washing.web.app, and we take enquiries by email at freshstartpressurewashing11@gmail.com."
+    "text": "No. FreshStart Pressure Washing is a Brisbane business based in Boondall, QLD. We are not connected to Fresh Start Pressure Washing in Adelaide, SA (freshstartpressurewashing.com.au), and the phone number 0438 330 316 is not ours. Our phone number is 0428 220 239. Our only website is freshstart-washing.web.app, and we take enquiries by email at freshstartpressurewashing11@gmail.com."
    }
   },
   {
@@ -271,7 +272,7 @@
       <a href="#quote">Contact</a>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--primary btn--sm" href="#quote">Get a free quote</a>
+      <a class="btn btn--primary btn--sm nav__quote" href="#quote">Get a free quote</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </div>
@@ -417,6 +418,8 @@
       <p class="quote__lede">Send us a few details and a couple of photos, and we'll get back to you with a free, no-obligation quote, usually the same day.</p>
       <ul class="contact-list">
         <li><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>Email</small><a href="mailto:freshstartpressurewashing11@gmail.com">freshstartpressurewashing11@<wbr>gmail.com</a></span></li>
+        <li><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>Call or text</small><a href="tel:+61428220239">0428 220 239</a></span></li>
+        <li><svg aria-hidden="true"><use href="#i-fb"/></svg><span><small>Facebook</small><a href="https://www.facebook.com/profile.php?id=61597073314914" target="_blank" rel="noopener">FreshStart on Facebook</a></span></li>
         <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span><small>Business hours</small>7 days, 11am to 6pm</span></li>
       </ul>
       <div class="guarantee">
@@ -567,7 +570,7 @@
       </details>
       <details class="qa">
         <summary>Are you the same business as Fresh Start Pressure Washing in Adelaide?<span class="qa__icon" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
-        <div class="qa__a"><p>No. FreshStart Pressure Washing is a Brisbane business based in Boondall, QLD. We are not connected to Fresh Start Pressure Washing in Adelaide, SA (freshstartpressurewashing.com.au), and the phone number 0438 330 316 is not ours. Our only website is freshstart-washing.web.app, and we take enquiries by email at freshstartpressurewashing11@gmail.com.</p></div>
+        <div class="qa__a"><p>No. FreshStart Pressure Washing is a Brisbane business based in Boondall, QLD. We are not connected to Fresh Start Pressure Washing in Adelaide, SA (freshstartpressurewashing.com.au), and the phone number 0438 330 316 is not ours. Our phone number is 0428 220 239. Our only website is freshstart-washing.web.app, and we take enquiries by email at freshstartpressurewashing11@gmail.com.</p></div>
       </details>
       <details class="qa">
         <summary>What are your opening hours?<span class="qa__icon" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></summary>
@@ -672,6 +675,8 @@
       <h4>Get in touch</h4>
       <ul>
         <li><a href="mailto:freshstartpressurewashing11@gmail.com">freshstartpressurewashing11@<wbr>gmail.com</a></li>
+        <li><a href="tel:+61428220239">0428 220 239</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61597073314914" target="_blank" rel="noopener">Facebook</a></li>
         <li>7 days, 11am to 6pm</li>
         <li><a class="footer__cta" href="#quote">Get a free quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
       </ul>
@@ -695,8 +700,8 @@
   <a class="btn btn--primary" href="#quote">Get a free quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
 </div>
 
-<script src="assets/js/surface-engine.js?v=13" defer></script>
-<script src="assets/js/app.js?v=13" defer></script>
+<script src="assets/js/surface-engine.js?v=15" defer></script>
+<script src="assets/js/app.js?v=15" defer></script>
 <script data-goatcounter="https://smuffinz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

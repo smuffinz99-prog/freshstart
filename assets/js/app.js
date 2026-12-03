@@ -131,7 +131,7 @@
       sweep: [0, 1, 0, 1], vmap: [0, 0, 0, 1], rows: 5, margin: 0.04,
       pT: 0, pS: 0, clean: 0, spray: 0, dry: 0, shine: -2, shineT: -1,
       time: 0, visible: true, needs: true, done: false, io: -1, fxLive: false,
-      q: 2, fAcc: 0, fN: 0, pk: 1,
+      q: innerWidth < 700 ? 1 : 2, fAcc: 0, fN: 0, pk: 1, auto: 0,
     };
     const perf = /[?&]perf=1/.test(location.search) ? (window.__gpFrames = []) : null;
     const fx = fxc.getContext('2d');
@@ -295,7 +295,7 @@
 
     let lastPct = -1, lastLabel = '';
     function ui() {
-      const io = clamp(st.pS / 0.03, 0, 1);
+      const io = scrolly ? clamp(st.pS / 0.03, 0, 1) : 0;
       if (io !== st.io) {
         st.io = io;
         fades.forEach((el) => {
@@ -333,7 +333,9 @@
       size(false);
 
       const run = hero.offsetHeight - stage.offsetHeight;
-      st.pT = scrolly && run > 0 ? clamp(-hero.getBoundingClientRect().top / run, 0, 1) : 0;
+      if (scrolly) st.pT = run > 0 ? clamp(-hero.getBoundingClientRect().top / run, 0, 1) : 0;
+      else if (!reduced && st.pair && html.classList.contains('gl-ready')) { st.auto += dt; st.pT = clamp((st.auto - 0.9) / 3.6, 0, 1); }
+      else st.pT = 0;
       st.pS += (st.pT - st.pS) * (1 - Math.exp(-dt * 8.5));
       if (Math.abs(st.pT - st.pS) < 0.00002) st.pS = st.pT;
       const prev = st.clean;
@@ -686,7 +688,7 @@
     if (!dock || !hero) return;
     onScroll(() => {
       const vh = window.innerHeight;
-      const past = hero.getBoundingClientRect().bottom < vh * 1.05;
+      const past = window.scrollY > 40;
       const q = quote.getBoundingClientRect(), f = footer.getBoundingClientRect();
       const hide = (q.top < vh * 0.75 && q.bottom > 0) || f.top < vh * 0.9;
       dock.classList.toggle('is-shown', past && !hide);

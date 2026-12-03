@@ -856,3 +856,14 @@ fieldset.field legend { padding: 0; margin-bottom: 8px; }
 .photos__drop:hover, .photos__drop.is-over { background: #0B2230; border-color: var(--aqua); }
 .photos__status.is-warn { color: #FF8A8F; }
 .form__error { background: #2A1418; color: #FF8A8F; }
+
+/* ---------------------------------------------------------------- phones: auto-play hero + sticky quote bar */
+html:not(.scrolly) .hero__outro { display: none; }
+@media (max-width: 760px) {
+  html:not(.scrolly) .hero__stage { height: 100svh; min-height: 560px; }
+  .nav .btn--sm.nav__quote { display: inline-flex; height: 38px; padding: 0 14px; font-size: 14px; }
+}
+@media (max-width: 760px) {
+  .dock { background: #0A1626; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .dock .btn { --h: 54px; font-size: 17px; }
+}
